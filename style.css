@@ -1,0 +1,280 @@
+@import 'utilities.css';
+body{
+    font-family: sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+header{
+    background: black;
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        100% 100%,
+        67% 90%,
+        0 100%
+    );
+    
+    
+}
+.container{
+    max-width: 1152px;
+    padding:0 15px;
+    margin: 0 auto;
+}
+header nav .left a{
+    color: white;
+    text-decoration: none;
+    margin-right: 2rem;
+    text-transform: uppercase;
+    transition: all.3s ease;
+}
+header nav .left a:hover{
+    color: aqua;
+}
+header nav {
+    padding: 2rem 0;
+}
+header nav .branding{
+    margin-right: 3rem;
+}
+.hero .right{
+    color: white;
+}
+.hero .right h6{
+    font-size: 1.6rem;
+    color: aqua;
+    margin-bottom: 0.5rem;
+}
+.hero.right h1{
+    font-size: 4rem;
+    font-weight: 100;
+}
+.hero.right h1 span{
+    color: aqua;
+}
+.hero.right p{
+    margin-bottom: 2rem;
+    text-decoration: none;
+}
+section{
+    padding: 6rem 0;
+    background-color:#3a3838;
+    color: black;
+    
+    
+}
+.about h1{
+    color: aqua;
+    margin-bottom: 1rem;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+.about h3{
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    color: white;
+    font-weight: 600;
+}
+.about p{
+    font-family: sans-serif;
+    color: blanchedalmond;
+    line-height: 1.9;
+}
+.section-heading{
+    color: #070606;
+    text-align: center;
+    margin-bottom: 1rem;
+    line-height: 0.5;
+}
+.section-heading +p{
+    color:rgb(236, 236, 233);
+    font-family: sans-serif;
+    margin-bottom: 6rem;
+    text-align: center;
+}
+.section-heading {
+    color: aqua;
+}
+.services{
+    background-color: rgb(68, 67, 67);
+}
+section  .card-wrapper{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-column-gap: 2rem;
+    grid-row-gap: 6rem;
+}
+.card{
+    background-color: rgb(162, 250, 221);
+    padding: 3rem 2rem;
+    position: relative;
+    text-align: center;
+    transition: all.3s ease;
+}
+.card img{
+    position: absolute;
+    top: -3.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.card h2{
+    font-weight: 400;
+    font-size: 1.2rem;
+}
+.card p{
+    font-family: sans-serif;
+    color: rgb(63, 63, 63);
+    line-height: 1.6;
+}
+.card:hover{
+    background: black;
+}
+.card:hover h2, .card:hover p{
+color: white;
+}
+.freelancer{
+    text-align: center;
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)) ,url(camera.png);
+    color: white;
+    clip-path: polygon(
+        0 0,
+        100% 0%,
+        100% 100%,
+        67% 80%,
+        0 100%
+    );
+    padding-bottom: 12rem;
+}
+.freelancer h1{
+font-size: 2rem;
+margin-bottom: 0.5rem;
+}
+.freelancer p{
+    margin-bottom: 2rem;
+    font-family: sans-serif;
+}
+.blog{
+    background-color: #070606;
+    clip-path: polygon(
+        0 0,
+        100% 0%,
+        100% 100%,
+        67% 93%,
+        0 100%
+    );
+    padding-bottom: 10rem;
+}
+.img-wrapper{
+    margin-bottom: 7.2rem;
+}
+.card-content h1{
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+.card-content a{
+color: rgb(72, 72, 70);
+text-decoration: none;
+}
+.card-content p{
+    font-family: sans-serif;
+    color: rgb(108, 101, 93);
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.card-content a:hover{
+color: aqua;
+}
+.img-wrapper img{
+    width:362 ;
+    height:200 ;
+    object-fit: cover;
+}
+.contact{
+    background-color: white;
+}
+.contact p{
+    color: rgb(61, 60, 59);
+}
+.contact h2{
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.Card{
+    background-color: white;
+    padding: 3rem 2rem;
+    position: relative;
+    text-align: center;
+    transition: all.3s ease;
+    margin-left: 12rem;
+}
+.Card img{
+    margin-bottom: -1rem;
+}
+.Card h1{
+margin-bottom: 1rem;
+font-weight: 400;
+}
+.Card h5{
+    font-size: 1rem;
+    color: rgb(151, 150, 150);
+    font-weight: 400;
+    margin-bottom: 4rem;
+}
+.contact{
+    background-color: rgb(251, 243, 233);
+}
+.input-wrap{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-gap: 2rem;
+    margin-bottom: 2rem;
+}
+.input-wrap-2{
+    display: flex;
+    flex-direction: column;
+}
+.input-wrap-2 input{
+    margin-bottom: 2rem;
+    border: 1px solid white;
+    font-size: 0.9rem;
+}
+.contact input{
+    padding: 0.5rem;
+    border: 1px solid white;
+    font-size: 0.9rem;
+}
+.input-wrap-2 textarea{
+    padding: 0.5rem;
+    border: 1px solid white;
+    font-size: 0.9rem;
+}
+.contact input:focus{
+    outline: none;
+}
+.input-wrap-2 textarea:focus{
+    outline: none;
+}
+.btn-wrapper{
+    text-align: center;
+    margin-top: 2rem;
+}
+footer{
+    background-color: #070606;
+    text-align: center;
+    padding: 5rem 0;
+}
+.footer-logo{
+    margin-bottom: 3rem;
+    width: 180px;
+}
+.footer-social a{
+margin-right: 1.5rem;
+}
+.copyright{
+    color: rgb(177, 172, 164);
+    margin-top: 4rem;
+}
+.footer-social{
+    margin-right: -1rem;
+}
